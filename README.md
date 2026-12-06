@@ -170,10 +170,20 @@ Index; Position (Schritte); Frequenz (kHz)
 
 ---
 
+
+## Lizenz
+
+Dieses Projekt steht unter der **[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0)** — siehe [`LICENSE`](LICENSE).
+
+**Erlaubt:** privater und Hobby-Nachbau, Amateurfunk-Nutzung, Anpassungen und Weiterentwicklung ohne kommerzielle Absicht.  
+**Nicht erlaubt:** die Software nutzen oder weitergeben, um damit Geld zu verdienen (Verkauf, bezahlte Dienste, kommerzielle Produkte usw.).
+
+Copyright (c) 2026 Patric Elsen DF7ZZ.
+
 ## Version
 
 **Projekt:** Magloop-Controller / Variablenkondensator-Steuerung  
 **Version:** V25.00  
 **Plattform:** ESP32 WROOM  
 **Sprache:** C++ / Arduino  
-**Lizenz:** Privatprojekt / Non-Commercial Use
+**Lizenz:** PolyForm Noncommercial 1.0.0 — siehe [`LICENSE`](LICENSE)
